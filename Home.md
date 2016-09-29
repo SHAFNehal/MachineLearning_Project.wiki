@@ -8,5 +8,7 @@ This is part of our course at UTSA Fall 2016 course (Machine Learning/BigData EE
  
 **Team Members**
 Rajitha Meka (rajithameka14@gmail.com)
+
 Rupa Nath (nathrupa@gmail.com)
+
 Syed Hasib Akhter Faruqui (shafnehal@gmail.com )
