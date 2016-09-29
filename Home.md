@@ -1,0 +1,5 @@
+Welcome to the Machine Learning Project wiki!
+
+> This part of our course at UTSA Fall 2016 course (Machine Learning/BigData EE-6973-001-Fall-2016). This repository will be used to collaborate with the team mates to both write and develop the code for the project.> 
+
+ 
